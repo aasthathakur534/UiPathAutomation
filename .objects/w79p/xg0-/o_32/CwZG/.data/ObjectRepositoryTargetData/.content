@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="19PPfSDkWkqWJ2GMDgMxyQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="blackwells.co.uk/bookshop/checkout" CVScreenId="073eeb7f-56c1-494b-b454-7a8437faa96b" DesignTimeRectangle="179, 622, 740, 41" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='email' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='email' aaname='* E-mail address' /&gt;" Guid="60db900f-72b2-405f-a4cc-eea072fd610d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Checkout Blackwell&amp;apos;s' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="059cbbf77f54c69e21358075238c4544.jpg" xmlns="">0qfURU5HW_kSUaeD9MBdHPw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

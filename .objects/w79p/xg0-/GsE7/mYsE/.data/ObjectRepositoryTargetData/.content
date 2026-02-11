@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jcTeRd4aU0mkBMWmgt24Og" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.thestorygraph.com/users/sign_in" CVScreenId="c19f4ded-63a5-4d6e-9ed8-781a775688e2" DesignTimeRectangle="453, 604, 462, 42" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='sign-in-btn' tag='BUTTON' /&gt;" Guid="9ccc06fb-85c6-4dca-ba5a-b3298cb6aada" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sign In | The StoryGraph' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="efb60537131449f2abdee49cdaef8ec1.jpg" xmlns="">0bLxeg1TuykitjrhGBI9aFg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

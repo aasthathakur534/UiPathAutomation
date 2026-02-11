@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="44FDxMvitUuYdnizXr8p9Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="blackwells.co.uk/bookshop/checkout" CVScreenId="f6711a46-9ccd-4c6d-bda6-3a540dd7f192" DesignTimeRectangle="679, 379, 210, 42" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='braintree-hosted-field-postalCode' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='postal-code' tag='INPUT' type='text' class='postalCode' aaname='Postal Code' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ba90a954-667a-4be0-8337-0cc2f5663295" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Checkout Blackwell&amp;apos;s' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="13d965d1ffb35aa8e5f986a7c5e4fc77.jpg" xmlns="">0CIrdqRfCbE6S4T4e3YFflw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

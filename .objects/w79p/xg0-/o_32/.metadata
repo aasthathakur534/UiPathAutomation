@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Search results for The Nation on No Ma",
+  "Type": "Screen",
+  "Id": "o_32eKu4EkSKQxadZNmoGA",
+  "Reference": "DyBtMqYkYE6b6prTYmyhVg/o_32eKu4EkSKQxadZNmoGA",
+  "ParentRef": "DyBtMqYkYE6b6prTYmyhVg/xg0-iQkAtk6Wm1LmMxV1mA",
+  "Created": "2026-02-11T11:48:02.7667093Z",
+  "Updated": "2026-02-11T11:48:02.7667093Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

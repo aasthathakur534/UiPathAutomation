@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Checkout",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "JamgW32dLkWSwGePq0nrzQ",
+  "Reference": "DyBtMqYkYE6b6prTYmyhVg/JamgW32dLkWSwGePq0nrzQ",
+  "ParentRef": "DyBtMqYkYE6b6prTYmyhVg/o_32eKu4EkSKQxadZNmoGA",
+  "Created": "2026-02-11T12:59:45.1229267Z",
+  "Updated": "2026-02-11T12:59:45.1229267Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

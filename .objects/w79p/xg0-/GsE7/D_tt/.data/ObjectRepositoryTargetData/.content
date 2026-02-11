@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yBCjmpAkFEi-rVONi7wFag" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.thestorygraph.com/books/0bee5f4b-3104-44ef-b2f5-a52dd7362a89" CVScreenId="feabc3d8-3c7b-438a-a71e-fe26327571c0" CvElementArea="738, 273, 84, 49" CvTextArea="770, 292, 20, 12" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="745, 279, 71, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='app.thestorygraph.com says' role='dialog' /&gt;&lt;ctrl name='OK' role='push button' /&gt;" Guid="40739698-7e27-4dd9-b554-3e84b2b64bef" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='The Nation on No Map: Black Anarchism and Abolition by William C*' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7e609029770fc87e97d5b3cd43eb905c.jpg" xmlns="">0I9Og37cN406S2ENAVnOvVw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Uux4x1KfRk2HhUFKN0wKyg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="blackwells.co.uk/bookshop/basket" CVScreenId="ae63e486-62ca-496d-b588-44870835d2fb" DesignTimeRectangle="655, 511, 60, 33" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;form&amp;gt;section&amp;gt;section&amp;gt;table' parentid='main-content' tag='TABLE' /&gt;&lt;webctrl id='qty_for_9781849354349' tag='INPUT' /&gt;" Guid="7e5b2c0f-9733-4562-8b63-e1f891230613" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Basket Blackwell&amp;apos;s' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="cfe79a8ca81202d31ea675ea2a78c99b.jpg" xmlns="">0ZvGi1cLYG0eS_IS3Zo-zQA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="AQ4ubXSOj0a291ot87G3zw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.thestorygraph.com/users/sign_in" CVScreenId="70acf7a0-202d-4dcc-ac42-f3dcb4a5d227" DesignTimeRectangle="453, 534, 462, 38" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='user_password' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='password' aaname='Password' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="0763b72e-f944-4b17-bcb2-c250135c8d85" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Sign In | The StoryGraph' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="93da981cc224474196b7b9e69ecb9efd.jpg" xmlns="">0yz8i6OqNnkyxHNMOrJiHUA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

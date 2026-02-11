@@ -1,0 +1,14 @@
+﻿{
+  "Name": "to read",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "NJ5tHUqxbUWYE5CMhw7Etg",
+  "Reference": "DyBtMqYkYE6b6prTYmyhVg/NJ5tHUqxbUWYE5CMhw7Etg",
+  "ParentRef": "DyBtMqYkYE6b6prTYmyhVg/GsE7u8xNw0WmNX1JKJm_lw",
+  "Created": "2026-02-11T09:18:00.0207605Z",
+  "Updated": "2026-02-11T09:18:00.0207605Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

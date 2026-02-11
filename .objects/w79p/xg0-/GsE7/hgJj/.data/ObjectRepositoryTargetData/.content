@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="w-ZazJTfuUWYz3GsdfUAqg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.thestorygraph.com" CVScreenId="f6ff2173-bab9-4259-8774-6eb1cd59792f" DesignTimeRectangle="152, 147, 60, 64" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='navbar' aaname='Explore' innertext='Explore' /&gt;" Guid="a33f94af-3db2-442d-a2c6-e4b37d89ba34" ScopeSelectorArgument="&lt;html app='chrome.exe' title='The StoryGraph' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="a54ad71871b2a3612f662c40d68c7aeb.jpg" xmlns="">09ZpHWra5ykSN8LOZVKYngg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

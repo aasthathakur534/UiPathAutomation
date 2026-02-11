@@ -1,0 +1,14 @@
+﻿{
+  "Name": "add to favorites",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "JQcPA7P1rEeUoJhAAUBwFQ",
+  "Reference": "DyBtMqYkYE6b6prTYmyhVg/JQcPA7P1rEeUoJhAAUBwFQ",
+  "ParentRef": "DyBtMqYkYE6b6prTYmyhVg/GsE7u8xNw0WmNX1JKJm_lw",
+  "Created": "2026-02-11T09:20:52.315314Z",
+  "Updated": "2026-02-11T09:20:52.315314Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

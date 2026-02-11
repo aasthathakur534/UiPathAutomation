@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MkwHuZq6xUCCceuG0SiQAg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.thestorygraph.com/browse" CVScreenId="03ba31cb-df87-448d-87e3-8dd367ec6677" DesignTimeRectangle="361, 428, 116, 23" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Filter all books' idx='2' tag='SPAN' innertext='Filter all books' /&gt;" Guid="01bb33a1-404f-479e-8a60-ddeca0fce700" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Browse Books | The StoryGraph' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="ac87e3bcda5c9c2977b1f4d07922395c.jpg" xmlns="">0cARf9Wj8PkG6HHa_WspF4A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

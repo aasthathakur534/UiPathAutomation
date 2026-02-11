@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7n3oFEyTD0SU08XzMlEIUQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="blackwells.co.uk/bookshop/checkout" CVScreenId="f317e346-35d7-43da-b873-32114a62f986" DesignTimeRectangle="260, 200, 648, 19" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Paying with Credit/Debit card' tag='DIV' /&gt;" Guid="d689e954-c7db-4904-bcd6-48df37263172" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Checkout Blackwell&amp;apos;s' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d93d2ff2555fe8d9c3c18d76cf0f001c.jpg" xmlns="">0c8mfWOcglE2zmJ2OqT7SYA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

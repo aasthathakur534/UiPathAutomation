@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MX_ar_vG8UOYzecZLH7sdw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.thestorygraph.com/browse" CVScreenId="21321dd6-0616-46f1-bdeb-6ced83a8fd4f" DesignTimeRectangle="919, 159, 320, 40" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='search' tag='INPUT' aaname='Search' /&gt;" Guid="4e406443-c5af-449b-b1cd-39b02a3cae01" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Browse Books | The StoryGraph' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="06d2399b7de5057913f6a6e6d3af9558.jpg" xmlns="">03Rvu9kzBjEu8jh7KrnC0ZA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

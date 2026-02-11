@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Explore",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "hgJj0ut1P0aOw5jv42WuJw",
+  "Reference": "DyBtMqYkYE6b6prTYmyhVg/hgJj0ut1P0aOw5jv42WuJw",
+  "ParentRef": "DyBtMqYkYE6b6prTYmyhVg/GsE7u8xNw0WmNX1JKJm_lw",
+  "Created": "2026-02-11T07:25:57.0721891Z",
+  "Updated": "2026-02-11T07:25:57.0721891Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="VcFgBI6_5UKSM8Mf0psfDQ" Reference="DyBtMqYkYE6b6prTYmyhVg/GsE7u8xNw0WmNX1JKJm_lw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="I3JaTi9QaU-toQ5AGkZRGQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEcSURBVDhPndO9K+hRHMfxlwwmsVlkuIuRTbJQdClFhEhRFH+AIsVgMJolwx3vfhkklJTMNi6Ga5ESQtyLq28ddTL5OfXpPL17/x7O90A7JjCJNlRhNK2NoRoVaMYiBnxou3jFf2ygA7d4wSOGsIKbxKyhLBfsp43IFjrxkOYhiScuZ8w5aosIepLkOVsbLiLoxTf8ybhVlHxW0IdS/Mq4w/SzPyXoT9xUxt2jtaigEdcZu1BUUImDjN1GeRFBtKWMvUBDUUEXnrK96aKCGhxn/E4sxrf8xT+s4zuuUhnfoTsTxHH+wCU208kYxHzKOFowgznMpgtWh/rUR2GNoOm9pH/iN45Sf5peM+aRE5xlCSYS470QhDmu6lfS8AZHqpnoItXmswAAAABJRU5ErkJggg==" Reference="DyBtMqYkYE6b6prTYmyhVg/GsE7u8xNw0WmNX1JKJm_lw" Selector="&lt;html app='chrome.exe' title='The StoryGraph' /&gt;" Url="https://app.thestorygraph.com/" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="67dbfc19175143e5f3e833a62db14fba.jpg" xmlns="">0a6Jzq9pZxUi2it42dU9Z9g</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

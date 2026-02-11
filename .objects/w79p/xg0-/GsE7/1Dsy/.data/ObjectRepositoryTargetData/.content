@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="y64GUo-Gj0GwQ4cDZ5oBtQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.thestorygraph.com/books/0bee5f4b-3104-44ef-b2f5-a52dd7362a89" CVScreenId="51ffad35-288b-4301-b670-3e728c17d496" DesignTimeRectangle="1219, 459, 24, 17" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='buy' tag='SPAN' innertext='buy' check:innerText='buy' /&gt;" Guid="4569fa9a-0f6c-4461-9162-6c09a5852bde" ScopeSelectorArgument="&lt;html app='chrome.exe' title='The Nation on No Map: Black Anarchism and Abolition by William C. Anderson | The StoryGraph' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="de4f5b2f67c6c2f4360c248cb621f326.jpg" xmlns="">0mhk9k2FEbU-8Uflz6s_wag</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

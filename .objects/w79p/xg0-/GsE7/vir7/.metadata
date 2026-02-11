@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Filter all books",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "vir7X80hqkev9QwdnJwnHg",
+  "Reference": "DyBtMqYkYE6b6prTYmyhVg/vir7X80hqkev9QwdnJwnHg",
+  "ParentRef": "DyBtMqYkYE6b6prTYmyhVg/GsE7u8xNw0WmNX1JKJm_lw",
+  "Created": "2026-02-11T07:34:02.5802113Z",
+  "Updated": "2026-02-11T07:34:02.5802113Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

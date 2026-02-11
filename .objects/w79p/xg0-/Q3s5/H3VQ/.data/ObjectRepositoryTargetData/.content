@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ttHbquy0-0q9HTR36c7SFg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.thestorygraph.com/books/0bee5f4b-3104-44ef-b2f5-a52dd7362a89" DesignTimeRectangle="8, 147, 1366, 581" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='The Nation on No Map: Black Anarchism and Abolition by William C*' role='document' /&gt;" Guid="9a3958cf-ca9a-4286-8e55-f629760c1a63" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='The Nation on No Map: Black Anarchism and Abolition by William C*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="677437db43eac3faddcd8e35ff771f27.jpg" xmlns="">0K9EycF7dTk-kB3mleeOzjg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

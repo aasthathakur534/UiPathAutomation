@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jeRHzI7H9kGR8k-f06yODQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="blackwells.co.uk/bookshop/search" DesignTimeRectangle="1121, 165, 88, 47" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='basket_label' tag='LABEL' for='basket_checkbox' /&gt;" Guid="5e489c99-2dfa-428a-b980-54ad9d482d31" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Search results for The Nation on No Map: Black Anarchism and Abolition William C. Anderson Blackwell&amp;apos;s' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="fc32643f62d425873b05d1c19ff2828d.jpg" xmlns="">0onZXhmKt5U2Hft0W3IK0LQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

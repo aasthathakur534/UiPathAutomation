@@ -1,0 +1,15 @@
+Email=jestermedson@gmail.com
+Password=Testing@123
+SearchBooks=The Nation on No Map
+Fn=Manya
+Ln=Sethi
+Ad=Site 13-A, Rajiv Gandhi, IT Park Rd
+Ad2=Chandigarh, 160101
+T=Chandigarh
+C=Chandigarh
+P=01724701122
+Cno=5186 0017 0000 8785
+ED=12 / 2036
+CVV=543
+PC=123456
+

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="soKGNBmfwkyUMsytRg7TDg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="blackwells.co.uk/bookshop/search" CVScreenId="97db690f-b5b8-4035-bb41-ceda5c7a3e88" DesignTimeRectangle="157, 167, 280, 41" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='Blackwells_Logo' tag='svg' innertext=' Blackwell&amp;apos;s The logo for &amp;quot;Blackwell&amp;apos;s&amp;quot; is a just the name, capitalised, coloured in Blackwell&amp;apos;s branded blue. On a mobile device, this changes to a branded blue box behind a white B and all other letters are hidden from view             ' /&gt;" Guid="caf24875-54b2-47c7-8ae2-b5d8ba972006" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Search results for The Nation on No Map: Black Anarchism and Abolition William C. Anderson Blackwell&amp;apos;s' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="c6c1072e5cc3ddeb8c18434425a91698.jpg" xmlns="">0CZPbeHVpIEuamfcmjBsfIw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

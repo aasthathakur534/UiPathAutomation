@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="D88A6i6xnk2CqTe1rlLwtw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="app.thestorygraph.com/browse" DesignTimeRectangle="442, 482, 290, 56" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='The Nation on No Map: Black Anarchism and Abolition' tag='A' /&gt;" Guid="2493dbc3-f4c8-4d10-afd8-0f309887946e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Browse Books | The StoryGraph' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="3c1f278c1a34875849058cce63351b03.jpg" xmlns="">0yesN69YX5U26aZD9vH4BLw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

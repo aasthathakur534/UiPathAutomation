@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1mibIh0wJ0iBkUpfQ6muxQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="blackwells.co.uk/bookshop/checkout" CVScreenId="6717b26b-e0a4-42c6-ac51-488b178aad99" DesignTimeRectangle="179, 408, 362, 41" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='billing-city' tag='INPUT' type='text' class='billing_city ng-pristine ng-untouched ng-empty ng-invalid ng-invalid-required' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='* Town/City' /&gt;" Guid="ba94f8a6-77f6-4138-91bc-eb6fc3cae876" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Checkout Blackwell&amp;apos;s' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="eb82a48b65674be1dd5261a03dadc228.jpg" xmlns="">0crH55cEFL0Kz47wK_8l65w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

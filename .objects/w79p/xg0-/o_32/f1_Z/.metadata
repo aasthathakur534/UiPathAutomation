@@ -1,0 +1,14 @@
+﻿{
+  "Name": "View full basket(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "f1_ZQRw0gkGh4Z3RNvHisg",
+  "Reference": "DyBtMqYkYE6b6prTYmyhVg/f1_ZQRw0gkGh4Z3RNvHisg",
+  "ParentRef": "DyBtMqYkYE6b6prTYmyhVg/o_32eKu4EkSKQxadZNmoGA",
+  "Created": "2026-02-11T12:48:26.9996359Z",
+  "Updated": "2026-02-11T12:48:26.9996359Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Add to basket",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "fWo1Qz_-ok2Xqcd5EMOHDA",
+  "Reference": "DyBtMqYkYE6b6prTYmyhVg/fWo1Qz_-ok2Xqcd5EMOHDA",
+  "ParentRef": "DyBtMqYkYE6b6prTYmyhVg/GsE7u8xNw0WmNX1JKJm_lw",
+  "Created": "2026-02-11T12:39:40.9881569Z",
+  "Updated": "2026-02-11T12:39:40.9881569Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

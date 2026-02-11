@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Data - File Explorer",
+  "Type": "Screen",
+  "Id": "pATFhl7x3kW0U9m7MTCHIw",
+  "Reference": "DyBtMqYkYE6b6prTYmyhVg/pATFhl7x3kW0U9m7MTCHIw",
+  "ParentRef": "DyBtMqYkYE6b6prTYmyhVg/veymdZS0bkqk0KqpVxv_PQ",
+  "Created": "2026-02-11T06:55:11.2059118Z",
+  "Updated": "2026-02-11T06:55:11.2059118Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

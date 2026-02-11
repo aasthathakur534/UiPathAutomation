@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT expiration",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "0U_bF6Z-Z02G1gs-PGdATw",
+  "Reference": "DyBtMqYkYE6b6prTYmyhVg/0U_bF6Z-Z02G1gs-PGdATw",
+  "ParentRef": "DyBtMqYkYE6b6prTYmyhVg/o_32eKu4EkSKQxadZNmoGA",
+  "Created": "2026-02-11T13:35:28.4104304Z",
+  "Updated": "2026-02-11T13:35:28.4104304Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
